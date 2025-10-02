@@ -1,5 +1,7 @@
 import { Module } from '@nestjs/common';
 import { ClientsModule, Transport } from '@nestjs/microservices';
+import { UsersModule } from './users/users.module';
+import { PaymentsModule } from './payments/payments.module';
 
 @Module({
   imports: [
@@ -11,7 +13,9 @@ import { ClientsModule, Transport } from '@nestjs/microservices';
           servers: ['nats://nats']
         }
       }
-    ])
+    ]),
+    UsersModule,
+    PaymentsModule
   ],
   controllers: [],
   providers: [],
