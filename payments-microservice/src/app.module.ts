@@ -10,7 +10,7 @@ import { PaymentsModule } from './payments/payments.module';
     TypeOrmModule.forRoot({
       type: 'mysql',
       host: 'mysql_db',
-      port: 3307,
+      port: 3306,
       database: 'nestjs_db',
       entities: [Payment, User],
       synchronize: true,
